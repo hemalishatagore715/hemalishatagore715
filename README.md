@@ -1,8 +1,8 @@
 
-<h1 align="center">Hey, I'm Hemalisha 👋</h1>
+<h1 align="center">Hey, I'm Hemalisha Tagore👋</h1>
 
 <h3 align="center">
-  Computer Science Engineering Student | Full Stack Developer | AI Enthusiast
+  Developer & Designer | Full Stack | AI, Cloud & DevOps
 </h3>
 
 <p align="center">
@@ -16,15 +16,15 @@
 </p>
 
 ---
-
 ## 👩‍💻 About Me
 
-- 🎓 2nd Year Computer Science Engineering student at Saveetha Engineering College
-- 💻 Interested in Full Stack Development and Software Engineering
-- 🤖 Exploring AI-powered applications and cloud technologies
-- 🌱 Currently learning DSA, Backend Development, and DevOps
-- 🚀 Building practical projects to improve my development skills
-- 🎯 Aspiring Software Engineer
+The most rewarding part of building technology is turning ideas into products that people find useful, intuitive, and memorable. This perspective shapes how I approach every project, design decision, and learning opportunity.
+
+Currently pursuing a Bachelor's degree in Computer Science and Engineering at Saveetha Engineering College, I focus on developing full-stack web applications, offering freelance graphic design services, and building a portfolio through hands-on projects. My interests extend across cloud computing, DevOps, software architecture, AI-powered applications, and UI/UX design — areas that influence how modern digital products are built, deployed, and scaled.
+
+Driven by curiosity and a hands-on approach, I aim to understand not just how software works, but why certain products succeed in solving real problems. I enjoy bringing engineering and creativity together, taking ownership of ideas, and continuously refining my technical and design skills.
+
+Always open to connecting with people who share a passion for building thoughtful technology and creating meaningful impact.
 
 ---
 
