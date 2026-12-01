@@ -1,6 +1,5 @@
 
 <h1 align="center">Hey, I'm Hemalisha Tagore👋</h1>
-
 <h3 align="center">
   Developer & Designer | Full Stack | AI, Cloud & DevOps
 </h3>
