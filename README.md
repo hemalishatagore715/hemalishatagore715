@@ -11,9 +11,6 @@
   </a>
 </p>
 
-<p align="center">
-  Building projects, learning new technologies, and exploring the world of software engineering.
-</p>
 
 ---
 ## 👩‍💻 About Me
