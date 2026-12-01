@@ -34,7 +34,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,nodejs,express,java,python,c,mongodb,mysql,sqlite,git,github,vscode,jupyter,numpy,pandas,docker,kubernetes,aws,linux&perline=12" alt="Technologies I'm learning" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <b>Frontend</b> · HTML · CSS · JavaScript · React · TypeScript
   <br/>
   <b>Backend</b> · Node.js · Express.js
@@ -48,7 +48,7 @@
   <b>Cloud & DevOps</b> · Linux · Docker · Kubernetes · AWS
   <br/>
   <b>Tools</b> · Git · GitHub · VS Code · Jupyter Notebook
-</p>
+</p> -->
 
 ---
 
