@@ -114,11 +114,9 @@ Payment reminder and invoice management platform for freelancers and small busin
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
+<!-- <p align="center">
   <img src="https://ghchart.rshah.org/7c3aed/hemalishatagore715" alt="GitHub Contribution Graph" width="100%" />
-</p>
+</p> -->
 
 ---
 
