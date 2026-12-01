@@ -130,7 +130,7 @@ Payment reminder and invoice management platform for freelancers and small busin
 
 ---
 
-## 🤝 Connect With Me
+## 📫 Connect With Me
 
 <p align="center">
   <a href="https://github.com/hemalishatagore715">
@@ -139,8 +139,8 @@ Payment reminder and invoice management platform for freelancers and small busin
   <a href="https://www.linkedin.com/in/hemalisha-tagore-7a88bb390">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
   </a>
-  <a href="mailto:hemalishatagore07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email" />
+  <a href="https://mail.google.com/mail/?view=cm&to=hemalishatagore07%40gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
