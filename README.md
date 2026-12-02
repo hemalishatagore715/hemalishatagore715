@@ -23,6 +23,7 @@ Gaining hands-on experience through academic and personal projects, turning idea
 As a freelance graphic designer, I bring creativity and an eye for detail to the digital experiences I build.
 
 Always learning, building, and open to collaborations, freelance design projects, and meaningful tech conversations.
+
 ---
 
 ## 🛠️ Tech Stack & Technologies I'm Learning
